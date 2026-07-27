@@ -1,0 +1,6 @@
+{
+  "name": "Nadia Kameti",
+  "description": "Nadia Kameti management app for tracking monthly committee installments, collections, members, and winners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
